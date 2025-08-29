@@ -1,0 +1,11 @@
+id,name,category,price,stock_quantity
+1,Laptop,Electronics,1200.00,10
+2,Smartphone,Electronics,800.00,25
+3,The Great Gatsby,Books,15.00,12
+4,To Kill a Mockingbird,Books,20.00,8
+5,Desk Chair,Furniture,75.00,50
+6,Coffee Maker,Appliances,60.00,30
+7,Headphones,Electronics,90.00,40
+8,A Brief History of Time,Books,25.00,3
+9,Desk Lamp,Furniture,35.00,100
+10,Blender,Appliances,45.00,5
